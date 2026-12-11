@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E23EF9DF30C0522100A2FBF5 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = E23EF9DE30C0522100A2FBF5 /* Alamofire */; };
+		E23EF9E430C052CF00A2FBF5 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = E23EF9E330C052CF00A2FBF5 /* SwiftyJSON */; };
+		E2507C2630CC240D00BAA650 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = E2507C2530CC240D00BAA650 /* SDWebImage */; };
+		E2507C2830CC240D00BAA650 /* SDWebImageMapKit in Frameworks */ = {isa = PBXBuildFile; productRef = E2507C2730CC240D00BAA650 /* SDWebImageMapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E23DABD330BC9228000AC36E /* WhatFlower.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WhatFlower.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +43,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E2507C2630CC240D00BAA650 /* SDWebImage in Frameworks */,
+				E23EF9E430C052CF00A2FBF5 /* SwiftyJSON in Frameworks */,
+				E2507C2830CC240D00BAA650 /* SDWebImageMapKit in Frameworks */,
+				E23EF9DF30C0522100A2FBF5 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +89,11 @@
 			);
 			name = WhatFlower;
 			packageProductDependencies = (
+				E23EF9DE30C0522100A2FBF5 /* Alamofire */,
+				E23EF9E030C0522100A2FBF5 /* AlamofireDynamic */,
+				E23EF9E330C052CF00A2FBF5 /* SwiftyJSON */,
+				E2507C2530CC240D00BAA650 /* SDWebImage */,
+				E2507C2730CC240D00BAA650 /* SDWebImageMapKit */,
 			);
 			productName = WhatFlower;
 			productReference = E23DABD330BC9228000AC36E /* WhatFlower.app */;
@@ -107,6 +123,11 @@
 			);
 			mainGroup = E23DABCA30BC9228000AC36E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E23EF9DD30C0522100A2FBF5 /* XCRemoteSwiftPackageReference "alamofire" */,
+				E23EF9E230C052CF00A2FBF5 /* XCRemoteSwiftPackageReference "swiftyjson" */,
+				E2507C2430CC240D00BAA650 /* XCRemoteSwiftPackageReference "sdwebimage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E23DABD430BC9228000AC36E /* Products */;
 			projectDirPath = "";
@@ -145,8 +166,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8APCJS3335;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhatFlower/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to take photos.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -176,8 +199,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8APCJS3335;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WhatFlower/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need camera access to take photos.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -341,6 +366,61 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E23EF9DD30C0522100A2FBF5 /* XCRemoteSwiftPackageReference "alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alamofire/alamofire";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.2;
+			};
+		};
+		E23EF9E230C052CF00A2FBF5 /* XCRemoteSwiftPackageReference "swiftyjson" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/swiftyjson/swiftyjson";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+		E2507C2430CC240D00BAA650 /* XCRemoteSwiftPackageReference "sdwebimage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sdwebimage/sdwebimage";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.21.7;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E23EF9DE30C0522100A2FBF5 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E23EF9DD30C0522100A2FBF5 /* XCRemoteSwiftPackageReference "alamofire" */;
+			productName = Alamofire;
+		};
+		E23EF9E030C0522100A2FBF5 /* AlamofireDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E23EF9DD30C0522100A2FBF5 /* XCRemoteSwiftPackageReference "alamofire" */;
+			productName = AlamofireDynamic;
+		};
+		E23EF9E330C052CF00A2FBF5 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E23EF9E230C052CF00A2FBF5 /* XCRemoteSwiftPackageReference "swiftyjson" */;
+			productName = SwiftyJSON;
+		};
+		E2507C2530CC240D00BAA650 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E2507C2430CC240D00BAA650 /* XCRemoteSwiftPackageReference "sdwebimage" */;
+			productName = SDWebImage;
+		};
+		E2507C2730CC240D00BAA650 /* SDWebImageMapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E2507C2430CC240D00BAA650 /* XCRemoteSwiftPackageReference "sdwebimage" */;
+			productName = SDWebImageMapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E23DABCB30BC9228000AC36E /* Project object */;
 }
